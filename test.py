@@ -1,0 +1,4 @@
+def hello():
+    print("Hello, 김호연!")
+hello()
+
